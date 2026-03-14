@@ -1,0 +1,77 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f6f2ff;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+h2{
+    color: #4b2aad;
+    margin-bottom: 20px;
+}
+
+/* CARD */
+table, form{
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* tabela */
+table{
+    border-collapse: collapse;
+    width: 600px;
+}
+
+th{
+    background-color: #6a3de8;
+    color: white;
+    padding: 10px;
+}
+
+td{
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even){
+    background-color: #f3efff;
+}
+
+a{
+    text-decoration: none;
+    color: #6a3de8;
+    font-weight: bold;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+form{
+    margin-bottom: 20px;
+}
+
+input{
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+input[type="submit"]{
+    background-color: #6a3de8;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover{
+    background-color: #512bbd;
+}
